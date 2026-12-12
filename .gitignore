@@ -2,7 +2,7 @@ data/raw/
 data/processed/
 *.db
 *.csv
-.venv/
+.hdfc/
 _pycache_/
 .ipynb_checkpoints/
 .DS_Store
